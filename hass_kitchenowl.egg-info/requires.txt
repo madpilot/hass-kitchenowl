@@ -1,5 +1,0 @@
-kitchenowl-python==0.0.3
-
-[test]
-pytest-homeassistant-custom-component
-pytest-asyncio
