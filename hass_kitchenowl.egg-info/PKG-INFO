@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: hass-kitchenowl
+Version: 0.1.0
+Summary: Home Assistant integration for KitchenOwl shopping lists
+Requires-Python: >=3.12
+Requires-Dist: kitchenowl-python==0.0.3
+Provides-Extra: test
+Requires-Dist: pytest-homeassistant-custom-component; extra == "test"
+Requires-Dist: pytest-asyncio; extra == "test"

@@ -1,0 +1,11 @@
+{
+  "domain": "kitchenowl",
+  "name": "KitchenOwl",
+  "codeowners": ["@madpilot"],
+  "config_flow": true,
+  "documentation": "https://github.com/madpilot/hass-kitchenowl",
+  "integration_type": "service",
+  "iot_class": "local_polling",
+  "requirements": ["kitchenowl-python==0.0.3"],
+  "version": "0.1.0"
+}
